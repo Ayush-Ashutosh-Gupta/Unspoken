@@ -1,0 +1,6 @@
+{
+  "name": "Unspoken",
+  "description": "High-energy offline native Android party game of forbidden words with local multiplayer pass & play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
