@@ -13,3 +13,5 @@
 google-services.json
 app/google-services.json
 .env
+my-upload-key.jks
+gradle/wrapper/dists/
