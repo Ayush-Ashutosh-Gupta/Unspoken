@@ -68,4 +68,8 @@ class CustomCardStorage(context: Context) {
         saveCustomCards(current)
         return current
     }
+
+    fun clearCustomCards() {
+        prefs.edit().remove("cards_json").apply()
+    }
 }
